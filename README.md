@@ -181,12 +181,6 @@
 
 - Version Control: Unity 2022.3.17f1
 
-
-- IDE: Visual Studio, Rider
-
-
-- Framework: .NET SDK version 8.0.401
-
 ## 발표자료
 [팀 노션](https://gorgeous-mousepad-03c.notion.site/7-14942b67318780e79804d46f90aecb77?pvs=4)
 
