@@ -178,20 +178,6 @@
         <br/>오브젝트 풀 사용 → 객체 관리가 단일화되어 코드가 간결해짐.</td>
     </table>
 
-## UML
-
-### 🧍🏻‍♂️ Human
-![HumanUML](https://github.com/user-attachments/assets/526721d7-5488-4eea-a0b2-d27caf4d0372)
-
-### 👾 Monster
-![MonsterUML](https://github.com/user-attachments/assets/bbb2ba65-2b0d-44f2-9377-6c0b2cfa4dbf)
-
-### 🎨 UI
-![UIUML](https://github.com/user-attachments/assets/1649e0f4-0c0b-471f-9aa9-52ce189b5d5a)
-
-### 🖥️ Manager
-![ManagerUML](https://github.com/user-attachments/assets/6ccffda0-2838-4528-b40e-9db7806cf87b)
-
 ---
 ## 기술스택
 
