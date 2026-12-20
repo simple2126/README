@@ -11,7 +11,8 @@
 
 ---
 ## 프로젝트 소개
-<img width="955" alt="Screenshot 2024-12-22 at 05 00 44" src="https://github.com/user-attachments/assets/519b7005-7b5b-4d3e-8ecc-821d65b8c7fa" />
+<img width="955" height="537" alt="BG" src="https://github.com/user-attachments/assets/f167e766-811e-4b7e-a79d-dd8a592b35a5" />
+
 
 
 ### 스토리
