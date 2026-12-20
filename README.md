@@ -37,15 +37,10 @@
 
 ## 팀소개
 
-<a href="https://github.com/ESe0l">
-  <img src="https://github.com/ESe0l&refresh=true">
-</a> | <a href="https://github.com/00ovo00">
-  <img src="https://github.com/00ovo00&refresh=true">
-</a> | <a href="https://github.com/simple2126">
-  <img src="https://github.com/simple2126&refresh=true">
-</a> | <a href="https://github.com/hi3816">
-  <img src="https://github.com/hi3816&refresh=true">
-</a>
+
+| ESe0l | 00ovo00 | simple2126 | hi3816 |
+|:---:|:---:|:---:|:---:|
+| <img src="https://avatars.githubusercontent.com/u/180899378?v=4" width="100"> (https://github.com/ESe0l) | <img src="https://avatars.githubusercontent.com/u/96408296?v=4" width="100"> (https://github.com/00ovo00) | <img src="https://avatars.githubusercontent.com/u/180929664?v=4" width="100"> (https://github.com/simple2126) | <img src="https://avatars.githubusercontent.com/u/99782819?v=4" width="100"> (https://github.com/hi3816) |
 
 ## 개발기간
 2024.11.25 - 2025.01.20
